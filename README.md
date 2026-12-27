@@ -5,7 +5,7 @@ Personal portfolio and research site, live at [amiteshmaurya.com](https://amites
 It is a full-stack project: a Next.js site, a REST API behind it, and a private content management system used to publish everything on the site.
 
 > The source code is in a private repository. This repository holds only this README and the license.
-
+  
 ## What is on the site
 
 | Section | What it contains |
